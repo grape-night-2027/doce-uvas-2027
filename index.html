@@ -1,0 +1,306 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>十二颗幸运葡萄 · 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071126;color:#fff2d6;text-align:center;font:16px Georgia,"Songti SC",SimSun,serif;overflow:hidden;--gold:#f5ce8c}#sky,canvas,main,body:after{position:fixed;inset:0;width:100%;height:100%}#sky{background:linear-gradient(#02091866,transparent 65%,#03071688),url(sky.webp) center bottom/cover;background-color:#020b21;transition:transform 2s;transform-origin:50% 77%}.prepare #sky{transform:scale(1.46);transition:transform 20s linear}.count #sky,.ring #sky{transform:scale(1.46)}body:after{content:'';pointer-events:none;background:radial-gradient(ellipse at 50% 39%,#02091c8f,transparent 57%);z-index:0}.ring:after,.count:after{background:#030a20a6}header,footer{position:fixed;left:4%;right:4%;display:flex;align-items:center;gap:12px;z-index:3}header{top:4%}footer{bottom:4%;justify-content:center;font-size:12px;letter-spacing:2px;text-shadow:0 1px 5px black}strong{font-weight:400;letter-spacing:3px;margin-right:auto;font-size:18px}svg{width:21px;height:21px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}header>svg{width:35px;height:40px;color:var(--gold)}button{color:inherit;cursor:pointer;border:1px solid #ffdfaa77;background:#08112499;border-radius:40px;padding:13px 23px;font:15px system-ui;letter-spacing:1px;transition:.25s}button:hover{border-color:#ffe4ac;filter:brightness(1.16);transform:translateY(-2px)}header button{padding:10px}main{z-index:2;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:0 4% 30vh;pointer-events:none}main button{pointer-events:auto}.primary{background:linear-gradient(115deg,#e5b775,#ffe8b7,#e6b577);color:#36230f;border-color:#fff0c8;padding:16px 36px;box-shadow:0 0 30px #f9ba5133;font-weight:550;letter-spacing:3px}.primary svg{margin-left:16px}h1,h2{font-weight:500;margin:2vh 0;letter-spacing:.09em;text-shadow:0 3px 25px #01091f}h1{font-size:clamp(36px,min(6vw,10vh),105px)}h2{font-size:clamp(24px,4vw,60px)}.orn{font-size:clamp(12px,1.35vw,20px);letter-spacing:.32em;color:var(--gold);display:flex;align-items:center;gap:14px}.orn:before,.orn:after{content:"";height:1px;width:6vw;background:linear-gradient(90deg,transparent,#ecc683)}.orn:after{transform:rotate(180deg)}p{line-height:1.9;letter-spacing:2px;margin:0 0 3.5vh;font-size:clamp(14px,1.2vw,21px)}small{font:13px system-ui;letter-spacing:1px;color:#eee1cd}#time{display:flex;gap:2vw;margin:2vh 0;font-size:clamp(38px,min(7vw,11vh),120px);font-variant-numeric:tabular-nums}#time span{display:grid;gap:6px}#time i{font-size:.68em;color:var(--gold);font-style:normal}.row{display:flex;gap:12px;align-items:center;margin-top:3vh}.row button{padding:14px 21px;letter-spacing:1px}.enter{animation:fade 1s both}@keyframes fade{from{opacity:0;translate:0 10px}}.count main,.ring main{padding-bottom:0}.count h1{font-size:min(45vw,45vh);animation:beat 1s infinite}@keyframes beat{from{opacity:.35;scale:.84}50%{opacity:1;scale:1}}#dial{position:relative;width:min(84vw,58vh,520px);aspect-ratio:1;border:1px solid #f3d09488;border-radius:50%;display:grid;place-content:center;padding:12px;background:#02091866;margin:5vh 0}b{position:absolute;translate:-50% -50%;border-radius:50%;width:11%;aspect-ratio:1;display:grid;place-items:center;background:radial-gradient(circle at 31% 20%,#fff9,#905385 20%,#411742 62%,#b28194);font-weight:400}.lit{background:radial-gradient(circle at 30% 20%,white,#f7ce76,#9e551d);color:#331913;box-shadow:0 0 23px #f9bd68}.now{scale:1.28}#wish{width:min(56vw,38vh,335px);overflow-wrap:anywhere;font-size:clamp(16px,2.65vh,25px);line-height:1.45;margin:12px auto}dialog{width:min(92vw,570px);max-height:86dvh;background:#10182c;color:inherit;border:1px solid #cda97488;border-radius:24px;padding:24px}dialog::backdrop{background:#020617bb;backdrop-filter:blur(8px)}input[type=text]{color:white;background:#ffffff09;border:1px solid #fff2;border-radius:12px;padding:12px;font-size:16px;width:78%;margin:5px}dialog h2{font-size:26px}#fields{max-height:47dvh;overflow:auto;margin:14px 0}label{display:block;color:var(--gold)}[hidden]{display:none!important}
+@media(max-width:650px){main{padding-bottom:19vh}#sky{background-size:auto 100%}h1{font-size:9vw}.row button{padding:12px;font-size:13px}header{gap:7px}strong{font-size:14px}p{letter-spacing:1px}#time{gap:3vw;font-size:11vw}small{font-size:12px}dialog{padding:15px}footer{font-size:11px}.orn{letter-spacing:.17em}}
+@media(max-height:550px){main{padding-bottom:0}header{top:2%}footer{bottom:1%}p{margin-bottom:10px}#wish{font-size:13px}}
+
+.tip{font:13px system-ui;letter-spacing:0;margin:10px 0;color:#dbc299}
+#fields>div{display:grid;grid-template-columns:38px 1fr 45px 32px 32px;align-items:center;gap:3px;color:var(--gold)}
+#fields input{width:100%;min-width:0;margin:4px 0;padding:11px 8px}
+#fields button{padding:4px 0;background:transparent;border:0;font-size:20px}
+#fields button:disabled{opacity:.18}
+#fields small{font-size:11px;letter-spacing:0}
+dialog{overflow:auto}
+#dial{flex:none}
+#upcoming{width:min(84vw,720px);height:10vh;overflow-wrap:anywhere}
+#upcoming small{color:#e3bc80;letter-spacing:3px}
+#upcoming div{margin-top:4px;font-size:clamp(14px,2.1vh,21px);line-height:1.3;color:#d4d0da;text-wrap:balance}
+@media(max-height:680px){.ring footer{bottom:1%}.ring #dial{width:min(84vw,52vh,520px)}.ring #wish{font-size:13px;width:min(56vw,36vh,335px);margin:4px auto}.ring .orn{visibility:hidden}.ring #upcoming div{font-size:12px}}
+@media(max-height:480px){.ring footer,.ring .orn{display:none}.ring #dial{margin:3vh 0}.ring #dial b{font-size:10px}.ring #dial small{font-size:10px}.ring #wish{line-height:1.1;font-size:12px}.ring #upcoming{height:15vh}}
+#welcome{position:fixed;inset:0;z-index:10;display:grid;place-items:center;background:radial-gradient(ellipse at center,#03091ddd,#040b2159 75%);backdrop-filter:blur(2px);transition:opacity .7s ease}
+#welcome.leaving{opacity:0;pointer-events:none}
+#begin,#begin:hover{display:grid;justify-items:center;background:none;border:none;border-radius:0;transform:none;padding:12px;color:#ffedc8;font:clamp(21px,3.2vh,34px) Georgia,"Songti SC",serif;letter-spacing:.14em;text-shadow:0 2px 14px #050818}
+#begin:focus-visible{outline:1px dashed #ffe2a8}
+#begin i{display:block;width:min(84vw,49dvh,550px);height:min(84vw,49dvh,550px)}
+#begin small{margin-top:12px;color:#f6d194;letter-spacing:.16em}
+#begin span,#begin small{animation:fade .7s .35s both}
+#pyro{position:fixed;inset:0;z-index:12;pointer-events:none;mix-blend-mode:screen}
+.prepare .orn{letter-spacing:.12em;font-variant-numeric:tabular-nums;font-size:clamp(15px,2.4vh,22px)}
+.wait .row{height:44px;margin-top:6px}
+.wait .row button{background:none;border:0;box-shadow:none;padding:10px 15px;color:#e9ddc8;font:400 13px/22px system-ui;letter-spacing:1px;text-shadow:0 1px 5px #000,0 0 12px #040916;opacity:.85}
+.wait .row button:is(:hover,:focus-visible){color:#ffe1a4;opacity:1;text-decoration:underline;text-underline-offset:4px}
+.wait #edit{position:fixed;bottom:calc(4% + 20px);left:50%;translate:-50% 0;white-space:nowrap}
+@media(max-height:550px){.wait #edit{bottom:calc(1% + 16px)}.wait .row{margin:0}.wait main{padding-bottom:12vh}}
+</style>
+<div id="sky"></div><canvas></canvas>
+<header><svg viewBox="0 0 36 42"><path d="M17 12Q16 4 25 2M18 9Q7 11 6 2Q17 1 18 9Z"/><g id="berries"></g></svg><strong>DOCE UVAS</strong><button id="exitDemo" hidden>退出预演</button><button id="sound" aria-label="声音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button><button id="full" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></header>
+<main></main><footer></footer>
+<dialog><h2>我的十二个愿望</h2><small id="saved"></small>　<button id="exportList" style="font-size:12px;padding:6px 10px">导出备份</button> <button id="loadBackup" style="font-size:12px;padding:6px 10px">导入备份</button><input type="file" id="backupFile" accept=".txt,text/plain" hidden><p class="tip">每个愿望展示 3 秒，建议写在 20 字以内</p><div id="fields"></div><label><input type="checkbox" id="hideText"> 钟响时隐藏愿望内容</label><br><button id="quick">▷ 预览许愿效果</button> <button class="primary" id="done">完成</button></dialog><audio loop src="background.mp3"></audio><div id="welcome"><button id="begin"><i aria-hidden="true"></i><span>开启你的跨年之旅</span><small>点击烟花，迎接 2027</small></button></div><script>const $=s=>document.querySelector(s), main=$('main'),foot=$('footer'),dialog=$('dialog'),music=$('audio'),target=Date.parse('2027-01-01T00:00:00+08:00'), seq=Array.from({length:12},(_,i)=>i)
+$('#berries').innerHTML=[[9,16],[18,16],[27,16],[13.5,24],[22.5,24],[18,32]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="4.3"/>').join('')
+let wishes=seq.map(()=>''),privateMode=false
+let base=null,dirty=false
+const statusLabel=$('#saved')
+function readList(){
+ try{
+ const raw=localStorage.getItem('doce-uvas-2027-public-v1')
+ if(raw===null)return {raw,list:seq.map(()=>''),hide:false}
+ const [list,hide]=JSON.parse(raw)
+ if(Array.isArray(list)&&list.length===12&&list.every(w=>typeof w==='string'))return {raw,list,hide:!!hide}
+ }catch{}
+ return null
+}
+function pull(){
+ const data=readList()
+ if(!data){statusLabel.textContent='无法读取本地记录，未覆盖原数据，请先导出';return}
+ if(dirty){statusLabel.textContent='本页有未保存的修改，请先导出';return}
+ if(data.raw!==base){
+ if(base!==null&&data.list.some((v,i)=>!v.trim()&&wishes[i].trim())){
+ statusLabel.textContent='另一页的记录较少，已保留本页内容，请先导出';return
+ }
+ base=data.raw;wishes=data.list;privateMode=data.hide
+ $('#hideText').checked=privateMode
+ refreshFields()
+ if($('#edit'))$('#edit').textContent='我的愿望 · '+filled()+'/12'
+ }
+ statusLabel.textContent=(data.raw===null?'此浏览器暂无记录':'本地已保存')+' · '+filled()+'/12'
+}
+function save(){
+ dirty=true
+ const data=readList()
+ if(!data||data.raw!==base){statusLabel.textContent='记录有变化，未覆盖。请导出本页后再核对';return}
+ try{
+ const next=JSON.stringify([wishes,privateMode])
+ localStorage.setItem('doce-uvas-2027-public-v1',next)
+ base=next;dirty=false
+ statusLabel.textContent='已保存到此浏览器 · '+filled()+'/12'
+ }catch{statusLabel.textContent='未能保存，请导出备份'}
+}
+$('#exportList').onclick=()=>{
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([wishes.map((w,i)=>wishNumber(i)+'　'+w).join('\n')],{type:'text/plain;charset=utf-8'}))
+ a.download='2027愿望清单.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+function filled(){return wishes.filter(x=>x.trim()).length}
+$('#hideText').checked=privateMode
+$('#hideText').onchange=e=>{privateMode=e.target.checked;save()}
+const inputs=[]
+function refreshFields(){
+ inputs.forEach(({el,count},i)=>{
+ el.value=wishes[i]
+ count.textContent=Array.from(wishes[i]).length+'/50'
+ count.style.color=Array.from(wishes[i]).length>20?'#ffbd74':'#abafc1'
+ })
+}
+seq.forEach(i=>{
+ const row=document.createElement('div')
+ row.innerHTML='<span>'+wishNumber(i)+'</span><input type="text" maxlength="50" aria-label="'+wishNumber(i)+'号愿望" placeholder="写下一个愿望…"><small></small>'
+ const el=row.querySelector('input'), count=row.querySelector('small')
+ inputs.push({el,count})
+ el.oninput=()=>{wishes[i]=el.value;count.textContent=Array.from(el.value).length+'/50';count.style.color=Array.from(el.value).length>20?'#ffbd74':'#abafc1';save()}
+ for(const step of [-1,1]){
+ const btn=document.createElement('button'),j=i+step
+ btn.textContent=step<0?'↑':'↓'
+ btn.setAttribute('aria-label',wishNumber(i)+'号愿望'+(step<0?'上移':'下移'))
+ btn.disabled=j<0||j>11
+ btn.onclick=()=>{[wishes[i],wishes[j]]=[wishes[j],wishes[i]];refreshFields();save();inputs[j].el.scrollIntoView({block:'nearest'})}
+ row.append(btn)
+ }
+ $('#fields').append(row)
+})
+function wishNumber(i){return String(i+1).padStart(2,'0')}
+refreshFields()
+pull()
+window.onstorage=e=>{if(e.key==='doce-uvas-2027-public-v1'&&!dialog.open)pull()}
+$('#quick').onclick=()=>{dialog.close();unlock();reset();demo=performance.now();draw()}
+$('#done').onclick=()=>dialog.close()
+dialog.onclose=()=>{if(!demo){last='';draw()}}
+let ctx,gain,muted=false,active=false,demo=0,last='',phase='',wake,scheduled=new Set(),offset=0
+async function sync(){try{let t=Date.now(),r=await fetch('./?time='+t,{method:'HEAD',cache:'no-store'}),u=Date.now(),d=Date.parse(r.headers.get('Date'));if(!demo&&d&&u-t<1800&&target-u>45000&&!Number(r.headers.get('age')))offset=d+500-(u+t)/2}catch{}}
+if(location.protocol==='https:'){sync();setInterval(sync,300000)}
+async function awaken(){try{wake=await navigator.wakeLock.request('screen')}catch{}}
+function unlock(){if(!ctx){ctx=new AudioContext();gain=ctx.createGain();gain.connect(ctx.destination)}ctx.resume();gain.gain.value=muted?0:1;awaken()}
+function tone(f,v,d,t){let o=ctx.createOscillator(),a=ctx.createGain();o.frequency.value=f;a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(v,t+.008);a.gain.exponentialRampToValueAtTime(.00001,t+d);o.connect(a).connect(gain);o.start(t);o.stop(t+d+.02)}
+function bells(ms){
+ if(!ctx||ms< -31000||ms>35000)return
+ function cue(at,fn){let delta=at-ms;if(delta>160||delta< -500||scheduled.has(at))return;scheduled.add(at);fn(ctx.currentTime+Math.max(0,delta/1000))}
+ for(let i=0;i<4;i++){cue(-20000+i*2400,t=>tone(784,.09,1,t));cue(-19600+i*2400,t=>tone(659,.08,1,t))}
+ for(let i=1;i<=10;i++)cue(-1000*i,t=>tone(940,.08,.12,t))
+ seq.forEach(i=>cue(i*3000,t=>[.5,1,1.004,1.19,1.51,2,2.76,3.99,5.4].forEach((x,j)=>tone(327*x,[.14,.215,.09,.085,.1,.074,.044,.033,.02][j],6-j*.55,t))))
+}
+function reset(){scheduled.clear();if(gain){gain.disconnect();gain=ctx.createGain();gain.connect(ctx.destination);gain.gain.value=muted?0:1}last=''}
+let musicState=''
+function updateMusic(ms){
+ const allowed=active&&!muted&&(ms< -21000||ms>=40000)
+ const state=allowed?'play':'pause'
+ if(allowed)music.volume=ms< -30000||ms>=40000?.32:Math.max(0,(-ms-21000)*.32/9000)
+ if(state===musicState)return
+ musicState=state
+ if(!allowed){music.muted=true;music.pause();return}
+ music.muted=false
+ music.play().catch(()=>{})
+}
+$('#sound').onclick=()=>{if(active&&!ctx){foot.onclick();return}muted=!muted;$('#sound').style.opacity=muted?.45:1;$('#sound').setAttribute('aria-label',muted?'开启声音':'静音');unlock();draw()}
+$('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('#full').hidden=true}}
+if(!document.fullscreenEnabled)$('#full').hidden=true
+document.onvisibilitychange=()=>{if(!document.hidden&&active){awaken();ctx?.resume();draw()}}
+const ornament=t=>'<div class="orn">'+t+'</div>',actions='<div class="row"><button class="primary" id="edit">我的愿望 · '+ 'NUM'+'</button><button id="preview">▷  跨年预演</button></div>'
+function show(id,html,note=''){if(last===id)return;last=id;main.innerHTML=html;foot.textContent=note;if($('#edit')){$('#edit').onclick=()=>{pull();dialog.showModal()};$('#preview').onclick=()=>{unlock();reset();demo=performance.now()+30000;draw()}}}
+function stop(){demo=0;reset();draw()}
+$('#exitDemo').onclick=stop
+const pad=x=>String(x).padStart(2,'0')
+if(typeof location!=='undefined'&&['127.0.0.1','localhost'].includes(location.hostname))$('strong').textContent='本地预览'
+const welcome=$('#welcome'), launch=$('#begin'), coverParts=[main,$('header'),foot]
+coverParts.forEach(el=>el.inert=true)
+function dismissWelcome(clicked){
+ if(active)return
+ active=true
+ coverParts.forEach(el=>el.inert=false)
+ welcome.inert=true
+ if(!clicked){welcome.remove();return}
+ const rect=$('#begin i').getBoundingClientRect()
+ welcome.classList.add('leaving')
+ setTimeout(()=>welcome.remove(),750)
+ celebrate(rect)
+ unlock()
+ draw()
+}
+launch.onclick=()=>dismissWelcome(true)
+function draw(){
+ let now=Date.now()+offset,real=now-target
+ if(demo&&(real>=-60000&&real<36000||performance.now()-demo>=42000)){demo=0;reset()}
+ const lockPreview=real>=-60000&&real<36000
+ $('#quick').hidden=lockPreview
+ let ms=demo?performance.now()-demo:real,s=Math.floor(ms/1000)
+ if(!active&&real>=-30000&&real<36000){dismissWelcome(false);$('#sound').style.background='#80552a'}
+ let state=s< -30?'wait':s< -10?'prepare':s<0?'count':s<36?'ring':'end'
+ if(phase!==state){phase=state;last='';document.body.className=state;if(!['wait','end'].includes(state))dialog.close();if(state==='ring'||state==='end')burst(.5,.22,150)}
+ $('#exitDemo').hidden=!demo
+ if(active){updateMusic(ms);bells(ms)}
+ let buttons=actions.replace('NUM',filled()+'/12')
+ if(state==='wait'){
+ show('wait',ornament('距离 2027 年还有')+'<div id="time"></div><small id="date"></small>'+buttons,'✦　MADRID　·　PUERTA DEL SOL　✦')
+ $('#preview').hidden=lockPreview
+ let n=-s;let d=new Date(now+28800000).toISOString()
+ if($('#date').dataset.s!==d.slice(0,19)){$('#date').dataset.s=d.slice(0,19);$('#date').textContent='北京时间　'+d.slice(0,10).replaceAll('-','.')+'　'+d.slice(11,19);$('#time').innerHTML=[Math.floor(n/86400),Math.floor(n/3600)%24,Math.floor(n/60)%60,n%60].map((x,i)=>'<span>'+pad(x)+'<small>'+'天时分秒'[i]+'</small></span>').join('<i>:</i>')}
+ }else if(state==='prepare'){
+ let i=s< -24?0:s< -18?1:s< -14?2:3
+ show('p'+i,ornament('<span id="remaining"></span>')+'<div class="enter"><h2>'+['准备好十二颗葡萄','想想你的新年愿望','这是报刻声，先别吃哦','等零点的第一声钟响'][i]+'</h2></div>','按自己的节奏慢慢吃，不用赶')
+ $('#remaining').textContent='距离新年还有 '+(-s)+' 秒'
+ }else if(state==='count')show(s,'<h1>'+(-s)+'</h1>','即将迎来 2027')
+ else if(state==='ring'){
+ let i=Math.floor(s/3)
+ show('r'+i,ornament('2027　新年快乐')+'<div id="dial">'+seq.map(j=>'<b class="'+(j<=i?'lit ':'')+(j===i?'now':'')+'" style="left:'+(50+50*Math.sin(j*Math.PI/6))+'%;top:'+(50-50*Math.cos(j*Math.PI/6))+'%">'+(j+1)+'</b>').join('')+'<small>第 '+(i+1)+' 颗葡萄</small><div id="wish"></div><small id="next"></small></div><div id="upcoming"><small></small><div></div></div>',demo?'许愿预演 · 每三秒切换一个愿望':'每一声钟响，许一个愿望')
+ $('#wish').textContent=privateMode||!wishes[i].trim()?'在心里许下愿望':wishes[i];$('#next').textContent=(i===11?'许愿时间 ':'下一声钟响 ')+(3-s%3)+' 秒';$('#dial').style.borderColor='rgba(255,220,160,'+(1-ms%3000/4000)+')'
+ $('#upcoming small').textContent=i===11?'':'下一个愿望'
+ $('#upcoming div').textContent=i===11?'愿你所愿，岁岁成真':privateMode||!wishes[i+1].trim()?'在心里许下一个愿望':wishes[i+1].trim()
+ }else show('end',ornament('FELIZ AÑO NUEVO')+'<h1>2027</h1><p>新年快乐，愿你所愿，岁岁成真。</p>'+(demo?'':buttons))
+ if(active&&!ctx)foot.textContent='点击此处开启钟声'
+}
+foot.onclick=()=>{if(active&&!ctx){unlock();draw();last=''}}
+const skyCanvas=$('canvas'),pyro=document.createElement('canvas')
+pyro.id='pyro';pyro.setAttribute('aria-hidden','true');document.body.append(pyro)
+const behind=skyCanvas.getContext('2d'),front=pyro.getContext('2d')
+const rnd=Math.random,TAU=Math.PI*2,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+let stars=[],dust=[],flashes=[],rockets=[],start=performance.now(),lastFrame=start,cycle=-1,anchor
+function resize(){
+ const d=Math.min(devicePixelRatio,1.6)
+ for(const c of [behind,front]){
+ c.canvas.width=innerWidth*d;c.canvas.height=innerHeight*d;c.setTransform(d,0,0,d,0,0);c.globalCompositeOperation='lighter'
+ }
+ if(!active)anchor=$('#begin i').getBoundingClientRect()
+}
+onresize=resize;resize()
+const sprites=['255,174,68','255,224,151','255,245,228','255,111,74','255,189,138'].map(rgb=>{
+ let t=document.createElement('canvas');t.width=t.height=48
+ let g=t.getContext('2d'),v=g.createRadialGradient(24,24,0,24,24,24)
+ for(const [r,a] of [[0,1],[.11,.95],[.2,.39],[.42,.105],[1,0]])v.addColorStop(r,'rgba('+rgb+','+a+')')
+ g.fillStyle=v;g.fillRect(0,0,48,48);return t
+})
+function light(c,x,y,size,col,a){
+ if(a<=.01)return
+ c.globalAlpha=Math.min(1,a);c.drawImage(sprites[col],x-size/2,y-size/2,size,size)
+}
+function flower(c,x,y,r,n,palette){
+ flashes.push({c,x,y,r,t:0})
+ for(let i=0;i<n;i++){
+ const a=rnd()*TAU,z=2*rnd()-1,core=i<n*.26
+ const speed=r*(core?.82:1.75)*Math.sqrt(1-z*z)*(.8+rnd()*.35)
+ const life=(core?.65:1.4)+rnd()*1.12
+ stars.push({c,x,y,u:speed*Math.cos(a),v:speed*Math.sin(a),g:r*(.28+rnd()*.18),t:0,life,col:core?2:palette[Math.floor(rnd()*palette.length)],sz:5+rnd()*7,trail:rnd()<.58})
+ }
+}
+function ember(c,x,y,u,v,col,life){
+ dust.push({c,x,y,u:u*.09+rnd()*10-5,v:v*.09+rnd()*10-5,col,t:0,life,size:2+rnd()*5})
+}
+function rise(x,y,r,duration,palette,n){
+ rockets.push({x,y,r,duration,palette,n,t:0,dx:(rnd()-.5)*r*.75})
+}
+function celebrate(rect){
+ rockets=[]
+ const y=rect.top+rect.height*.45
+ flower(front,innerWidth*.5,y,rect.width*.57,205,[0,1,1,2])
+ if(!reduced)for(const x of [.22,.78])setTimeout(()=>flower(behind,innerWidth*x,innerHeight*.26,rect.width*.28,85,[1,3,4]),280+rnd()*220)
+}
+function burst(x,y,n){flower(behind,x*innerWidth,y*innerHeight,Math.min(innerWidth*.25,innerHeight*.22),n,[0,1,2])}
+function animate(now){
+ const dt=Math.min(.04,(now-lastFrame)/1000);lastFrame=now
+ for(const c of [front,behind])c.clearRect(0,0,innerWidth,innerHeight)
+ if(!active){
+ const step=Math.floor((now-start)/1570)
+ if(step!==cycle){
+ cycle=step
+ const w=anchor.width,x=innerWidth/2,y=anchor.top+w*.44
+ if(step%2===0)rise(x,y,w*.45,step===0?.48:.79,[0,1,1,2,4],215)
+ else{
+ rise(x-w*.28,y+w*.07,w*.22,.55,[0,3,4],74)
+ rise(x+w*.29,y-w*.12,w*.24,.96,[1,2,4],87)
+ }
+ }
+ }
+ rockets=rockets.filter(q=>{
+ q.t+=dt;const p=Math.min(1,q.t/q.duration),x=q.x+q.dx*(1-p)+Math.sin(p*13)*1.4,y=q.y+q.r*1.2*(1-p)**1.55
+ for(let j=0;j<5;j++)ember(front,x,y+rnd()*8,0,30,j%2,.12+rnd()*.32)
+ light(front,x,y,29,0,.8);light(front,x,y,11,2,1)
+ if(p>=1)flower(front,q.x,q.y,q.r,q.n,q.palette)
+ return p<1
+ })
+ flashes=flashes.filter(f=>{
+ f.t+=dt;light(f.c,f.x,f.y,f.r*2,0,.42*Math.exp(-f.t*3));light(f.c,f.x,f.y,f.r*.82,2,.95*Math.exp(-f.t*12));return f.t<1.25
+ })
+ stars=stars.filter(p=>{
+ p.t+=dt;const drag=Math.exp(-1.8*dt),a=Math.min(1,(p.life-p.t)*1.8)
+ p.u*=drag;p.v=p.v*drag+p.g*dt;p.x+=p.u*dt;p.y+=p.v*dt
+ if(p.trail&&rnd()<dt*39&&a>.35&&dust.length<3400)ember(p.c,p.x-p.u*dt*rnd(),p.y-p.v*dt*rnd(),p.u,p.v,rnd()<.72?0:p.col,.24+rnd()*.55)
+ light(p.c,p.x,p.y,p.sz,p.col,a*(.68+.32*rnd()))
+ return p.t<p.life
+ })
+ dust=dust.filter(p=>{
+ p.t+=dt;p.x+=p.u*dt;p.y+=p.v*dt;p.v+=25*dt
+ light(p.c,p.x,p.y,p.size,p.col,(1-p.t/p.life)*(.3+rnd()*.67))
+ return p.t<p.life
+ })
+ if(active&&!stars.length&&!dust.length&&!flashes.length){pyro.style.visibility='hidden'}
+ requestAnimationFrame(animate)
+}
+setInterval(()=>{if(active&&!reduced&&!['count','prepare'].includes(phase))burst(rnd()<.5?.05+rnd()*.2:.75+rnd()*.2,.08+rnd()*.32,85)},2150)
+draw();setInterval(draw,40);requestAnimationFrame(animate)
+
+$('#loadBackup').onclick=()=>$('#backupFile').click()
+$('#backupFile').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return
+ e.target.value=''
+ try{
+ if(file.size>20000)throw Error()
+ const rows=(await file.text()).replace(/^\uFEFF/,'').replace(/\r/g,'').replace(/\n+$/,'').split('\n')
+ if(rows.length!==12)throw Error()
+ const next=rows.map((s,i)=>{
+ if(!s.startsWith(wishNumber(i)+'　')||s.length>53)throw Error()
+ return s.slice(3)
+ })
+ const count=next.filter(w=>w.trim()).length
+ if(!count)throw Error()
+ if(!confirm('导入 '+count+' 条愿望？'+(filled()?'这将替换当前清单，建议先导出备份。':'')))return
+ wishes=next;refreshFields();save()
+ }catch{alert('请选用原网站导出的愿望清单 TXT 文件。')}
+}
+</script></html>
